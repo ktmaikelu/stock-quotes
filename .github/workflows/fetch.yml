@@ -1,0 +1,39 @@
+name: Fetch quotes
+
+on:
+  schedule:
+    # Mon–Fri UTC, after US close (21:00 UTC winter / 20:00 UTC summer).
+    # 21:40 UTC = 05:40 Taipei; 22:20 UTC = 06:20 Taipei (backup run).
+    - cron: "40 21 * * 1-5"
+    - cron: "20 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-quotes
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - run: python fetch_quotes.py
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "quotes: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
