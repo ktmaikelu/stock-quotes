@@ -1,0 +1,524 @@
+{
+  "generated_at_utc": "2026-12-09T12:41:43Z",
+  "source": "Yahoo Finance via yfinance (regular-session daily closes)",
+  "session_date": "2026-12-08",
+  "watchlist_count": 39,
+  "missing": [],
+  "stale": [],
+  "top_movers_abs": [
+    {
+      "symbol": "UNFI",
+      "date": "2026-12-08",
+      "close": 55.39,
+      "prev_date": "2026-12-07",
+      "prev_close": 48.65,
+      "change": 6.74,
+      "pct": 13.854
+    },
+    {
+      "symbol": "HPE",
+      "date": "2026-12-08",
+      "close": 47.18,
+      "prev_date": "2026-12-07",
+      "prev_close": 43.97,
+      "change": 3.21,
+      "pct": 7.3
+    },
+    {
+      "symbol": "NEXA",
+      "date": "2026-12-08",
+      "close": 10.38,
+      "prev_date": "2026-12-07",
+      "prev_close": 11.11,
+      "change": -0.73,
+      "pct": -6.571
+    },
+    {
+      "symbol": "W",
+      "date": "2026-12-08",
+      "close": 93.46,
+      "prev_date": "2026-12-07",
+      "prev_close": 98.61,
+      "change": -5.15,
+      "pct": -5.223
+    },
+    {
+      "symbol": "CRDO",
+      "date": "2026-12-08",
+      "close": 90.85,
+      "prev_date": "2026-12-07",
+      "prev_close": 94.99,
+      "change": -4.14,
+      "pct": -4.358
+    },
+    {
+      "symbol": "PARR",
+      "date": "2026-12-08",
+      "close": 63.71,
+      "prev_date": "2026-12-07",
+      "prev_close": 66.25,
+      "change": -2.54,
+      "pct": -3.834
+    },
+    {
+      "symbol": "COHR",
+      "date": "2026-12-08",
+      "close": 230.5,
+      "prev_date": "2026-12-07",
+      "prev_close": 238.95,
+      "change": -8.45,
+      "pct": -3.536
+    },
+    {
+      "symbol": "PBF",
+      "date": "2026-12-08",
+      "close": 59.11,
+      "prev_date": "2026-12-07",
+      "prev_close": 60.89,
+      "change": -1.78,
+      "pct": -2.923
+    },
+    {
+      "symbol": "BTSG",
+      "date": "2026-12-08",
+      "close": 69.79,
+      "prev_date": "2026-12-07",
+      "prev_close": 67.93,
+      "change": 1.86,
+      "pct": 2.738
+    },
+    {
+      "symbol": "INCY",
+      "date": "2026-12-08",
+      "close": 116.84,
+      "prev_date": "2026-12-07",
+      "prev_close": 120.11,
+      "change": -3.27,
+      "pct": -2.723
+    }
+  ],
+  "stocks": {
+    "NVDA": {
+      "date": "2026-12-08",
+      "close": 129.86,
+      "prev_date": "2026-12-07",
+      "prev_close": 130.87,
+      "change": -1.01,
+      "pct": -0.772
+    },
+    "TSM": {
+      "date": "2026-12-08",
+      "close": 337.64,
+      "prev_date": "2026-12-07",
+      "prev_close": 340.8,
+      "change": -3.16,
+      "pct": -0.927
+    },
+    "AMD": {
+      "date": "2026-12-08",
+      "close": 418.96,
+      "prev_date": "2026-12-07",
+      "prev_close": 428.69,
+      "change": -9.73,
+      "pct": -2.27
+    },
+    "AMZN": {
+      "date": "2026-12-08",
+      "close": 259.43,
+      "prev_date": "2026-12-07",
+      "prev_close": 255.26,
+      "change": 4.17,
+      "pct": 1.634
+    },
+    "B": {
+      "date": "2026-12-08",
+      "close": 36.02,
+      "prev_date": "2026-12-07",
+      "prev_close": 36.55,
+      "change": -0.53,
+      "pct": -1.45
+    },
+    "BAC": {
+      "date": "2026-12-08",
+      "close": 46.54,
+      "prev_date": "2026-12-07",
+      "prev_close": 46.54,
+      "change": 0.0,
+      "pct": 0.0
+    },
+    "BRK-B": {
+      "date": "2026-12-08",
+      "close": 577.37,
+      "prev_date": "2026-12-07",
+      "prev_close": 576.28,
+      "change": 1.09,
+      "pct": 0.189
+    },
+    "BTSG": {
+      "date": "2026-12-08",
+      "close": 69.79,
+      "prev_date": "2026-12-07",
+      "prev_close": 67.93,
+      "change": 1.86,
+      "pct": 2.738
+    },
+    "CIEN": {
+      "date": "2026-12-08",
+      "close": 263.74,
+      "prev_date": "2026-12-07",
+      "prev_close": 270.39,
+      "change": -6.65,
+      "pct": -2.459
+    },
+    "CNC": {
+      "date": "2026-12-08",
+      "close": 61.53,
+      "prev_date": "2026-12-07",
+      "prev_close": 62.65,
+      "change": -1.12,
+      "pct": -1.788
+    },
+    "COHR": {
+      "date": "2026-12-08",
+      "close": 230.5,
+      "prev_date": "2026-12-07",
+      "prev_close": 238.95,
+      "change": -8.45,
+      "pct": -3.536
+    },
+    "CRDO": {
+      "date": "2026-12-08",
+      "close": 90.85,
+      "prev_date": "2026-12-07",
+      "prev_close": 94.99,
+      "change": -4.14,
+      "pct": -4.358
+    },
+    "CSTM": {
+      "date": "2026-12-08",
+      "close": 20.49,
+      "prev_date": "2026-12-07",
+      "prev_close": 20.35,
+      "change": 0.14,
+      "pct": 0.688
+    },
+    "FN": {
+      "date": "2026-12-08",
+      "close": 311.5,
+      "prev_date": "2026-12-07",
+      "prev_close": 312.71,
+      "change": -1.21,
+      "pct": -0.387
+    },
+    "GM": {
+      "date": "2026-12-08",
+      "close": 83.71,
+      "prev_date": "2026-12-07",
+      "prev_close": 84.35,
+      "change": -0.64,
+      "pct": -0.759
+    },
+    "GOOG": {
+      "date": "2026-12-08",
+      "close": 280.06,
+      "prev_date": "2026-12-07",
+      "prev_close": 283.98,
+      "change": -3.92,
+      "pct": -1.38
+    },
+    "HPE": {
+      "date": "2026-12-08",
+      "close": 47.18,
+      "prev_date": "2026-12-07",
+      "prev_close": 43.97,
+      "change": 3.21,
+      "pct": 7.3
+    },
+    "ICHR": {
+      "date": "2026-12-08",
+      "close": 25.9,
+      "prev_date": "2026-12-07",
+      "prev_close": 26.22,
+      "change": -0.32,
+      "pct": -1.22
+    },
+    "INCY": {
+      "date": "2026-12-08",
+      "close": 116.84,
+      "prev_date": "2026-12-07",
+      "prev_close": 120.11,
+      "change": -3.27,
+      "pct": -2.723
+    },
+    "INTC": {
+      "date": "2026-12-08",
+      "close": 55.35,
+      "prev_date": "2026-12-07",
+      "prev_close": 55.64,
+      "change": -0.29,
+      "pct": -0.521
+    },
+    "KGC": {
+      "date": "2026-12-08",
+      "close": 19.61,
+      "prev_date": "2026-12-07",
+      "prev_close": 19.92,
+      "change": -0.31,
+      "pct": -1.556
+    },
+    "LITE": {
+      "date": "2026-12-08",
+      "close": 557.22,
+      "prev_date": "2026-12-07",
+      "prev_close": 552.29,
+      "change": 4.93,
+      "pct": 0.893
+    },
+    "MPC": {
+      "date": "2026-12-08",
+      "close": 362.08,
+      "prev_date": "2026-12-07",
+      "prev_close": 370.3,
+      "change": -8.22,
+      "pct": -2.22
+    },
+    "MU": {
+      "date": "2026-12-08",
+      "close": 665.15,
+      "prev_date": "2026-12-07",
+      "prev_close": 678.12,
+      "change": -12.97,
+      "pct": -1.913
+    },
+    "MXL": {
+      "date": "2026-12-08",
+      "close": 41.77,
+      "prev_date": "2026-12-07",
+      "prev_close": 42.6,
+      "change": -0.83,
+      "pct": -1.948
+    },
+    "NEM": {
+      "date": "2026-12-08",
+      "close": 111.36,
+      "prev_date": "2026-12-07",
+      "prev_close": 112.52,
+      "change": -1.16,
+      "pct": -1.031
+    },
+    "NEXA": {
+      "date": "2026-12-08",
+      "close": 10.38,
+      "prev_date": "2026-12-07",
+      "prev_close": 11.11,
+      "change": -0.73,
+      "pct": -6.571
+    },
+    "OSCR": {
+      "date": "2026-12-08",
+      "close": 25.12,
+      "prev_date": "2026-12-07",
+      "prev_close": 24.54,
+      "change": 0.58,
+      "pct": 2.363
+    },
+    "PARR": {
+      "date": "2026-12-08",
+      "close": 63.71,
+      "prev_date": "2026-12-07",
+      "prev_close": 66.25,
+      "change": -2.54,
+      "pct": -3.834
+    },
+    "PBF": {
+      "date": "2026-12-08",
+      "close": 59.11,
+      "prev_date": "2026-12-07",
+      "prev_close": 60.89,
+      "change": -1.78,
+      "pct": -2.923
+    },
+    "SNDK": {
+      "date": "2026-12-08",
+      "close": 89.6,
+      "prev_date": "2026-12-07",
+      "prev_close": 90.83,
+      "change": -1.23,
+      "pct": -1.354
+    },
+    "SSRM": {
+      "date": "2026-12-08",
+      "close": 25.16,
+      "prev_date": "2026-12-07",
+      "prev_close": 25.46,
+      "change": -0.3,
+      "pct": -1.178
+    },
+    "STRL": {
+      "date": "2026-12-08",
+      "close": 281.97,
+      "prev_date": "2026-12-07",
+      "prev_close": 282.42,
+      "change": -0.45,
+      "pct": -0.159
+    },
+    "TIGO": {
+      "date": "2026-12-08",
+      "close": 81.6,
+      "prev_date": "2026-12-07",
+      "prev_close": 81.06,
+      "change": 0.54,
+      "pct": 0.666
+    },
+    "TSLA": {
+      "date": "2026-12-08",
+      "close": 364.7,
+      "prev_date": "2026-12-07",
+      "prev_close": 368.12,
+      "change": -3.42,
+      "pct": -0.929
+    },
+    "TTMI": {
+      "date": "2026-12-08",
+      "close": 60.82,
+      "prev_date": "2026-12-07",
+      "prev_close": 60.24,
+      "change": 0.58,
+      "pct": 0.963
+    },
+    "UBER": {
+      "date": "2026-12-08",
+      "close": 62.38,
+      "prev_date": "2026-12-07",
+      "prev_close": 63.86,
+      "change": -1.48,
+      "pct": -2.318
+    },
+    "UNFI": {
+      "date": "2026-12-08",
+      "close": 55.39,
+      "prev_date": "2026-12-07",
+      "prev_close": 48.65,
+      "change": 6.74,
+      "pct": 13.854
+    },
+    "W": {
+      "date": "2026-12-08",
+      "close": 93.46,
+      "prev_date": "2026-12-07",
+      "prev_close": 98.61,
+      "change": -5.15,
+      "pct": -5.223
+    }
+  },
+  "benchmarks": {
+    "^GSPC": {
+      "name": "S&P 500",
+      "date": "2026-12-08",
+      "close": 7257.0801,
+      "prev_date": "2026-12-07",
+      "prev_close": 7222.54,
+      "change": 34.54,
+      "pct": 0.478
+    },
+    "^IXIC": {
+      "name": "Nasdaq Composite",
+      "date": "2026-12-08",
+      "close": 24026.1094,
+      "prev_date": "2026-12-07",
+      "prev_close": 23826.0391,
+      "change": 200.0703,
+      "pct": 0.84
+    },
+    "^DJI": {
+      "name": "Dow Jones",
+      "date": "2026-12-08",
+      "close": 50738.8008,
+      "prev_date": "2026-12-07",
+      "prev_close": 50420.6094,
+      "change": 318.1914,
+      "pct": 0.631
+    },
+    "^RUT": {
+      "name": "Russell 2000",
+      "date": "2026-12-08",
+      "close": 2716.49,
+      "prev_date": "2026-12-07",
+      "prev_close": 2725.26,
+      "change": -8.77,
+      "pct": -0.322
+    },
+    "^SOX": {
+      "name": "PHLX Semiconductor (SOX)",
+      "date": "2026-12-08",
+      "close": 8933.8203,
+      "prev_date": "2026-12-07",
+      "prev_close": 8991.8496,
+      "change": -58.0293,
+      "pct": -0.645
+    },
+    "^VIX": {
+      "name": "VIX",
+      "date": "2026-12-09",
+      "close": 22.65,
+      "prev_date": "2026-12-08",
+      "prev_close": 21.83,
+      "change": 0.82,
+      "pct": 3.756
+    },
+    "^TNX": {
+      "name": "US 10Y yield (x10)",
+      "date": "2026-12-08",
+      "close": 5.004,
+      "prev_date": "2026-12-07",
+      "prev_close": 5.004,
+      "change": 0.0,
+      "pct": 0.0
+    },
+    "DX-Y.NYB": {
+      "name": "US Dollar Index (DXY)",
+      "date": "2026-12-09",
+      "close": 104.709,
+      "prev_date": "2026-12-08",
+      "prev_close": 104.74,
+      "change": -0.031,
+      "pct": -0.03
+    },
+    "CL=F": {
+      "name": "WTI crude",
+      "date": "2026-12-09",
+      "close": 82.39,
+      "prev_date": "2026-12-08",
+      "prev_close": 82.29,
+      "change": 0.1,
+      "pct": 0.122
+    },
+    "BZ=F": {
+      "name": "Brent crude",
+      "date": "2026-12-09",
+      "close": 88.42,
+      "prev_date": "2026-12-08",
+      "prev_close": 90.75,
+      "change": -2.33,
+      "pct": -2.567
+    },
+    "GC=F": {
+      "name": "Gold",
+      "date": "2026-12-09",
+      "close": 3796.1001,
+      "prev_date": "2026-12-08",
+      "prev_close": 3797.1001,
+      "change": -1.0,
+      "pct": -0.026
+    },
+    "BTC-USD": {
+      "name": "Bitcoin",
+      "date": "2026-12-09",
+      "close": 49321.8594,
+      "prev_date": "2026-12-08",
+      "prev_close": 47297.5195,
+      "change": 2024.3398,
+      "pct": 4.28
+    }
+  }
+}
