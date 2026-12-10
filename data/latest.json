@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-10T09:56:58Z",
+  "generated_at_utc": "2026-12-10T10:30:05Z",
   "source": "Yahoo Finance via yfinance (regular-session daily closes)",
   "session_date": "2026-12-09",
   "watchlist_count": 39,
   "missing": [
-    "TSLA"
+    "INTC"
   ],
   "stale": [],
   "top_movers_abs": [
@@ -252,14 +252,6 @@
       "change": 1.96,
       "pct": 1.678
     },
-    "INTC": {
-      "date": "2026-12-09",
-      "close": 57.55,
-      "prev_date": "2026-12-08",
-      "prev_close": 55.35,
-      "change": 2.2,
-      "pct": 3.975
-    },
     "KGC": {
       "date": "2026-12-09",
       "close": 20.24,
@@ -372,6 +364,14 @@
       "change": 1.06,
       "pct": 1.299
     },
+    "TSLA": {
+      "date": "2026-12-09",
+      "close": 349.02,
+      "prev_date": "2026-12-08",
+      "prev_close": 364.7,
+      "change": -15.68,
+      "pct": -4.299
+    },
     "TTMI": {
       "date": "2026-12-09",
       "close": 63.79,
@@ -454,11 +454,11 @@
     "^VIX": {
       "name": "VIX",
       "date": "2026-12-10",
-      "close": 21.46,
+      "close": 21.55,
       "prev_date": "2026-12-09",
       "prev_close": 20.73,
-      "change": 0.73,
-      "pct": 3.521
+      "change": 0.82,
+      "pct": 3.956
     },
     "^TNX": {
       "name": "US 10Y yield (x10)",
@@ -472,47 +472,47 @@
     "DX-Y.NYB": {
       "name": "US Dollar Index (DXY)",
       "date": "2026-12-10",
-      "close": 104.798,
+      "close": 104.764,
       "prev_date": "2026-12-09",
       "prev_close": 104.65,
-      "change": 0.148,
-      "pct": 0.141
+      "change": 0.114,
+      "pct": 0.109
     },
     "CL=F": {
       "name": "WTI crude",
       "date": "2026-12-10",
-      "close": 82.13,
+      "close": 82.55,
       "prev_date": "2026-12-09",
       "prev_close": 82.01,
-      "change": 0.12,
-      "pct": 0.146
+      "change": 0.54,
+      "pct": 0.658
     },
     "BZ=F": {
       "name": "Brent crude",
       "date": "2026-12-10",
-      "close": 89.95,
+      "close": 90.4,
       "prev_date": "2026-12-09",
       "prev_close": 89.7,
-      "change": 0.25,
-      "pct": 0.279
+      "change": 0.7,
+      "pct": 0.78
     },
     "GC=F": {
       "name": "Gold",
       "date": "2026-12-10",
-      "close": 3787.8,
+      "close": 3791.0,
       "prev_date": "2026-12-09",
       "prev_close": 3801.8,
-      "change": -14.0,
-      "pct": -0.368
+      "change": -10.8,
+      "pct": -0.284
     },
     "BTC-USD": {
       "name": "Bitcoin",
       "date": "2026-12-10",
-      "close": 47691.3086,
+      "close": 47858.1211,
       "prev_date": "2026-12-09",
       "prev_close": 50420.1289,
-      "change": -2728.8203,
-      "pct": -5.412
+      "change": -2562.0078,
+      "pct": -5.081
     }
   }
 }
